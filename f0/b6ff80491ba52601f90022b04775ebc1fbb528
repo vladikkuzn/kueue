@@ -1,0 +1,44 @@
+cmd/experimental/skills/kueue-pr-evidence-perf-delta/SKILL.md
+  s_d01125100d1416::t_ea2f1a94fc4c20 1-2,4-34,37-60,64-122,128-129,142-241
+  s_acb69be265f6cc::t_e790e342b7fdd2 123-126,130-138,141
+  s_737a88e3254e74::t_67b5df68501eff 127
+  s_acb69be265f6cc::t_c878e209bb55c5 3
+  s_737a88e3254e74::t_cc79697919786f 61-63
+  s_acb69be265f6cc::t_d317985695fa2e 139-140
+  s_737a88e3254e74::t_43e753723fcaf9 35-36
+cmd/experimental/skills/README.md
+  s_acb69be265f6cc::t_d81a3dc8c28adb 27,30,68-69
+  s_737a88e3254e74::t_cc79697919786f 23
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "f0b6ff80491ba52601f90022b04775ebc1fbb528",
+  "prompts": {},
+  "sessions": {
+    "s_737a88e3254e74": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23abe-6477-7351-9157-03d6a0ad550c",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": null
+    },
+    "s_acb69be265f6cc": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "agent-49208c42-4d97-4025-9b52-104240de37e3",
+        "model": "unknown"
+      },
+      "human_author": "vladikkuzn <vladikkuzn1@gmail.com>"
+    },
+    "s_d01125100d1416": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22022-7b41-74f3-aae2-7919b1641744",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "vladikkuzn <vladikkuzn1@gmail.com>"
+    }
+  }
+}
