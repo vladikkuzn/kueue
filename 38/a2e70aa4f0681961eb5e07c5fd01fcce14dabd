@@ -1,0 +1,23 @@
+charts/kueue/README.md.gotmpl
+  s_7e3aab341c5e62::t_b563b9f19ce0b9 71
+charts/kueue/README.md
+  s_7e3aab341c5e62::t_b563b9f19ce0b9 69
+charts/kueue/tests/mutatingadmissionpolicy_test.yaml
+  s_7e3aab341c5e62::t_b563b9f19ce0b9 62-80
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "38a2e70aa4f0681961eb5e07c5fd01fcce14dabd",
+  "prompts": {},
+  "sessions": {
+    "s_7e3aab341c5e62": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23aed-f199-7102-ace9-24a43b6599f5",
+        "model": "gpt-6.1-terra"
+      },
+      "human_author": "vladikkuzn <vladikkuzn1@gmail.com>"
+    }
+  }
+}
