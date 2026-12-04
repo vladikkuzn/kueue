@@ -1,0 +1,21 @@
+charts/kueue/README.md
+  s_03921eeb95a751::t_6d6bd0ad516abd 85
+charts/kueue/README.md.gotmpl
+  s_03921eeb95a751::t_18ba2a55c1228f 75,87
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "57e069e05533f308dd09a558dbd52255fba649ff",
+  "prompts": {},
+  "sessions": {
+    "s_03921eeb95a751": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24070-74f8-7fe3-9c74-6614c42e1c6b",
+        "model": "gpt-6.1-terra"
+      },
+      "human_author": "vladikkuzn <vladikkuzn1@gmail.com>"
+    }
+  }
+}
