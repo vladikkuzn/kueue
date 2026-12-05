@@ -1,0 +1,21 @@
+pkg/controller/admissionchecks/provisioning/controller.go
+  s_6c1d76f73a1944::t_5fcbca7a112c70 551-556
+pkg/controller/admissionchecks/provisioning/controller_test.go
+  s_6c1d76f73a1944::t_5fcbca7a112c70 275
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "d992f4a48f6ac66df020dd2500cb5542c7879a36",
+  "prompts": {},
+  "sessions": {
+    "s_6c1d76f73a1944": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1edec-4447-74e1-b857-3211eb5dd63e",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "vladikkuzn <vladikkuzn1@gmail.com>"
+    }
+  }
+}
