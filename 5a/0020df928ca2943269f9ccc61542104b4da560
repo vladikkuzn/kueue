@@ -1,0 +1,16 @@
+OWNERS_ALIASES
+  h_e4bdc46d73e6f7 93-94
+cmd/experimental/skills/OWNERS
+  h_e4bdc46d73e6f7 5
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "5a0020df928ca2943269f9ccc61542104b4da560",
+  "prompts": {},
+  "humans": {
+    "h_e4bdc46d73e6f7": {
+      "author": "vladikkuzn <vladikkuzn1@gmail.com>"
+    }
+  }
+}
