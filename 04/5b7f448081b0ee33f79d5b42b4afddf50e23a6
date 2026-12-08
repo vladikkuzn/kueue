@@ -1,0 +1,21 @@
+pkg/controller/jobframework/OWNERS
+  s_788d3fb11eec8a::t_39fa26c0d93d13 10-11,15-16
+OWNERS_ALIASES
+  s_788d3fb11eec8a::t_39fa26c0d93d13 66-67
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "045b7f448081b0ee33f79d5b42b4afddf50e23a6",
+  "prompts": {},
+  "sessions": {
+    "s_788d3fb11eec8a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25645-5f14-7a93-87a3-f34d31a11ae6",
+        "model": "gpt-6.1-terra"
+      },
+      "human_author": null
+    }
+  }
+}
