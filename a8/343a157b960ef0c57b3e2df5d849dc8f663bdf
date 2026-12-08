@@ -1,0 +1,30 @@
+site/OWNERS
+  s_7f148d26b0b76e::t_a00963884d87b3 13-15
+  s_97950908096041::t_4ed365fed6b590 11-12
+OWNERS_ALIASES
+  s_7f148d26b0b76e::t_ca96bbee3c5cde 101-102
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "a8343a157b960ef0c57b3e2df5d849dc8f663bdf",
+  "prompts": {},
+  "sessions": {
+    "s_7f148d26b0b76e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2574d-7527-7a40-bb14-602f0bbfbdb2",
+        "model": "gpt-6.1-terra"
+      },
+      "human_author": "vladikkuzn <vladikkuzn1@gmail.com>"
+    },
+    "s_97950908096041": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25799-5db2-7412-818b-b86c3217a84a",
+        "model": "gpt-6.1-terra"
+      },
+      "human_author": null
+    }
+  }
+}
