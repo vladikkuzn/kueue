@@ -1,0 +1,23 @@
+OWNERS_ALIASES
+  s_ceb79c6cf2717f::t_b9d5e53a6e7c45 34-35
+pkg/cache/scheduler/OWNERS
+  s_ceb79c6cf2717f::t_b9d5e53a6e7c45 5-7
+pkg/scheduler/OWNERS
+  s_ceb79c6cf2717f::t_b9d5e53a6e7c45 1-4
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "e14021fdd4257ff86526109c79aeb14f1348be64",
+  "prompts": {},
+  "sessions": {
+    "s_ceb79c6cf2717f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a254fe-b346-7f42-9adf-9a91c5c24074",
+        "model": "gpt-6.1-terra"
+      },
+      "human_author": "vladikkuzn <vladikkuzn1@gmail.com>"
+    }
+  }
+}
