@@ -1,0 +1,33 @@
+pkg/config/validation_test.go
+  s_1076ae0e3ada7c::t_06fbe9b169f027 4015,4032
+pkg/features/kube_features.go
+  s_1076ae0e3ada7c::t_06fbe9b169f027 1742,1746-1747,1784-1785,1789,1798-1827
+  s_6f778934bdbfbc::t_a8cf99c1d6db12 1741,1743,1828
+pkg/features/kube_features_test.go
+  s_1076ae0e3ada7c::t_06fbe9b169f027 183,193-195,229-244
+  s_6f778934bdbfbc::t_dbcf9f162d6544 101,245-249
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "d3b6ffab56101ee5650b7d75bbc64dc55acad491",
+  "prompts": {},
+  "sessions": {
+    "s_1076ae0e3ada7c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25a92-2e7b-7831-8d80-3b974ab49408",
+        "model": "gpt-6.1-terra"
+      },
+      "human_author": "vladikkuzn <vladikkuzn1@gmail.com>"
+    },
+    "s_6f778934bdbfbc": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "784bd2bd-bdd4-45cf-af94-c1b03c4f6e6d",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "vladikkuzn <vladikkuzn1@gmail.com>"
+    }
+  }
+}
