@@ -1,0 +1,21 @@
+pkg/features/kube_features.go
+  s_3ddb65122ce281::t_04d4b1b1439985 1789,1791,1795
+pkg/features/kube_features_test.go
+  s_3ddb65122ce281::t_468abd600bbef5 39-49,52-53,55,217-233
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "b2c60ce8131c60251b21b8948074aeaf47a27102",
+  "prompts": {},
+  "sessions": {
+    "s_3ddb65122ce281": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ab2a8650-51c3-40af-9d7e-dc8f685df952",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "vladikkuzn <vladikkuzn1@gmail.com>"
+    }
+  }
+}
