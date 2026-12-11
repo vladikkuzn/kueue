@@ -1,0 +1,19 @@
+pkg/features/kube_features.go
+  s_30d2d552177096::t_b357286f9b2665 1738-1739
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "1dd4694ba66c7d9f690ef9ef9a96f89693fa61fe",
+  "prompts": {},
+  "sessions": {
+    "s_30d2d552177096": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2672e-c106-71f3-a927-bd10e61446d0",
+        "model": "gpt-6.1-terra"
+      },
+      "human_author": "vladikkuzn <vladikkuzn1@gmail.com>"
+    }
+  }
+}
