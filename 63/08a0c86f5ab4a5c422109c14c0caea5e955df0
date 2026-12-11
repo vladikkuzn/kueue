@@ -1,0 +1,37 @@
+pkg/features/kube_features.go
+  s_c2fef9aae0dfa4::t_df92c9767cd536 1738-1739,1816,1831-1836,1839
+  s_c9185c1d2d631e::t_968f80bb67c6b9 21,26,1740-1760
+  s_c2fef9aae0dfa4::t_9e2aa387580c4c 1838
+  s_c2fef9aae0dfa4::t_5c6aaee9afe0c8 1837
+pkg/config/metrics_test.go
+  s_c9185c1d2d631e::t_968f80bb67c6b9 155
+cmd/kueue/app/server.go
+  s_c9185c1d2d631e::t_968f80bb67c6b9 778
+pkg/features/kube_features_test.go
+  s_c9185c1d2d631e::t_968f80bb67c6b9 26,536-1320
+  s_c2fef9aae0dfa4::t_df92c9767cd536 234-257
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "6308a0c86f5ab4a5c422109c14c0caea5e955df0",
+  "prompts": {},
+  "sessions": {
+    "s_c2fef9aae0dfa4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26261-204d-7780-b8a7-05d74d848be4",
+        "model": "gpt-6.1-terra"
+      },
+      "human_author": "vladikkuzn <vladikkuzn1@gmail.com>"
+    },
+    "s_c9185c1d2d631e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2624e-83c3-7bd3-a132-c34fffe539cd",
+        "model": "gpt-6.1-terra"
+      },
+      "human_author": "vladikkuzn <vladikkuzn1@gmail.com>"
+    }
+  }
+}
