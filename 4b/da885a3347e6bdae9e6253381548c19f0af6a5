@@ -1,0 +1,19 @@
+cmd/experimental/skills/kueue-pr-evidence-contract-delta/SKILL.md
+  s_0b261129d00f65::t_62e87b4b3f78d9 39-40,46-47,57-62,102-103,119
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "4bda885a3347e6bdae9e6253381548c19f0af6a5",
+  "prompts": {},
+  "sessions": {
+    "s_0b261129d00f65": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "644647fd-6bed-4ed5-b9f7-4a394fe964d2",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "vladikkuzn <vladikkuzn1@gmail.com>"
+    }
+  }
+}
