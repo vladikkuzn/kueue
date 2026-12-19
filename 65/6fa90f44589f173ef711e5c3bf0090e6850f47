@@ -1,0 +1,75 @@
+README.md
+  s_2e04304294e06f::t_6bbfda2ca3ff04 79,143
+hack/make/verify.mk
+  s_0b261129d00f65::t_f00337ec57344e 155,185-189,456-459,507-510
+hack/testing/linkchecker/README.md
+  s_0b261129d00f65::t_d81f6911c28fff 5-6,80
+hack/testing/markdown-links/inbound-links.txt
+  s_0b261129d00f65::t_34a47ee5dc7ab1 1-2
+hack/testing/markdown-links/verify.py
+  s_0b261129d00f65::t_f54c5c06cf7d78 1-169
+hack/testing/markdown-links/verify_test.py
+  s_0b261129d00f65::t_cdd26d931c3755 1-93
+keps/168-2-pending-workloads-visibility/README.md
+  s_0b261129d00f65::t_bbfa8b9b912617 118,124,130
+keps/2724-topology-aware-scheduling/README.md
+  s_0b261129d00f65::t_00844b3d8bee95 954
+keps/487-kubectl-plugin/README.md
+  s_0b261129d00f65::t_e32c46f5d9e395 385
+keps/7610-config-population/README.md
+  s_0b261129d00f65::t_b6078b46044464 36
+site/content/en/community/contribution_guidelines/website.md
+  s_0b261129d00f65::t_0f9011e7993819 24
+site/content/en/docs/tasks/run/python_jobs.md
+  s_0b261129d00f65::t_80d7a295ff0f5b 27
+site/content/en/docs/tasks/troubleshooting/troubleshooting_agent_skills.md
+  s_0b261129d00f65::t_ece20b07cf20d6 90-91
+site/content/en/v0.20/docs/tasks/run/python_jobs.md
+  s_0b261129d00f65::t_95ae36304ed79e 27
+site/content/en/v0.20/docs/tasks/troubleshooting/troubleshooting_agent_skills.md
+  s_0b261129d00f65::t_636065d74ccf89 90-91
+site/content/en/v0.21/docs/tasks/run/python_jobs.md
+  s_0b261129d00f65::t_bc74ced574ddea 27
+site/content/en/v0.21/docs/tasks/troubleshooting/troubleshooting_agent_skills.md
+  s_0b261129d00f65::t_3ac7f70b38046c 90-91
+site/content/zh-CN/docs/tasks/run/python_jobs.md
+  s_0b261129d00f65::t_844f7e9fba377c 25
+site/content/zh-CN/docs/tasks/troubleshooting/troubleshooting_agent_skills.md
+  s_0b261129d00f65::t_66de3a745c230b 84-85
+site/content/zh-CN/v0.20/docs/tasks/run/python_jobs.md
+  s_0b261129d00f65::t_aa18ca6c927e01 25
+site/content/zh-CN/v0.20/docs/tasks/troubleshooting/troubleshooting_agent_skills.md
+  s_0b261129d00f65::t_52d44719310ed0 84-85
+site/content/zh-CN/v0.21/docs/tasks/run/python_jobs.md
+  s_0b261129d00f65::t_f9811d55234e96 25
+site/content/zh-CN/v0.21/docs/tasks/troubleshooting/troubleshooting_agent_skills.md
+  s_0b261129d00f65::t_1cee25692d2b99 84-85
+test/performance/e2e/jobs/README.md
+  s_0b261129d00f65::t_19417bed2aeab7 25
+test/performance/scheduler/README.md
+  s_0b261129d00f65::t_409532a622f315 3,11,15
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "656fa90f44589f173ef711e5c3bf0090e6850f47",
+  "prompts": {},
+  "sessions": {
+    "s_0b261129d00f65": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "644647fd-6bed-4ed5-b9f7-4a394fe964d2",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "vladikkuzn <vladikkuzn1@gmail.com>"
+    },
+    "s_2e04304294e06f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28e47-7538-75a1-a6f8-f2adaf76ec7f",
+        "model": "gpt-6.1-terra"
+      },
+      "human_author": "vladikkuzn <vladikkuzn1@gmail.com>"
+    }
+  }
+}
