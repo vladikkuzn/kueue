@@ -1,0 +1,21 @@
+pkg/features/kube_features.go
+  s_825fcdc3092c27::t_83ba021fb75e94 1729
+pkg/features/kube_features_test.go
+  s_825fcdc3092c27::t_86b0ea2d011dc3 583
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "aaa1858809aacd1eba1b325b24d13183537ac163",
+  "prompts": {},
+  "sessions": {
+    "s_825fcdc3092c27": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2753d-aba9-78d0-961e-bd23047e103c",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "vladikkuzn <vladikkuzn1@gmail.com>"
+    }
+  }
+}
