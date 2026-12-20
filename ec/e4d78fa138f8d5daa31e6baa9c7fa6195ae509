@@ -1,0 +1,29 @@
+hack/make/deps.mk
+  s_511769cf026596::t_3e07c74bf46c7f 33-34
+  s_511769cf026596::t_f54a00066580b6 166-189
+  s_511769cf026596::t_138469a5f1b4c3 68
+  s_511769cf026596::t_f1bcf4ea7ae1a1 190-191,292
+hack/make/verify.mk
+  s_511769cf026596::t_a999107717b493 185-192,194-212
+  s_511769cf026596::t_7b13ce5a40791f 482,533
+hack/testing/linkchecker/README.md
+  s_511769cf026596::t_d66b49bd4ed549 5
+hack/testing/markdown-links/inbound-links.txt
+  s_511769cf026596::t_ff8bf7c0045849 1-3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "ece4d78fa138f8d5daa31e6baa9c7fa6195ae509",
+  "prompts": {},
+  "sessions": {
+    "s_511769cf026596": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "aed7763a-f252-4cd3-91d5-0c43761fce06",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "vladikkuzn <vladikkuzn1@gmail.com>"
+    }
+  }
+}
