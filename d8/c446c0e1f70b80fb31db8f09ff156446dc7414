@@ -1,0 +1,25 @@
+site/content/en/docs/tasks/troubleshooting/troubleshooting_agent_skills.md
+  s_511769cf026596::t_cda46a8722e36f 90-91
+site/content/en/v0.19/docs/tasks/run/python_jobs.md
+  s_511769cf026596::t_e2275fa8efa157 27
+site/content/zh-CN/docs/tasks/run/python_jobs.md
+  s_511769cf026596::t_480c5faa6d48b5 25
+site/content/zh-CN/v0.19/docs/tasks/run/python_jobs.md
+  s_511769cf026596::t_cdf63c9fe5a2c2 25
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "d8c446c0e1f70b80fb31db8f09ff156446dc7414",
+  "prompts": {},
+  "sessions": {
+    "s_511769cf026596": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "aed7763a-f252-4cd3-91d5-0c43761fce06",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "vladikkuzn <vladikkuzn1@gmail.com>"
+    }
+  }
+}
