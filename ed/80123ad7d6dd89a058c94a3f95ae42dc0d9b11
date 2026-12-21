@@ -3,7 +3,7 @@ cmd/kueueviz/frontend/src/hooks/useWebSocket.test.ts
 cmd/kueueviz/frontend/package-lock.json
   h_027f582e324e2c 27-29,38-39,610-612,1339-1348,1362-1364,1370-1379,1389-1681,5461-5473,5500-5537,5548-5554
 cmd/kueueviz/frontend/src/hooks/useWebSocket.ts
-  h_027f582e324e2c 34-35,37,40-49,52-53,56-59,61,63,67-74,92-93
+  h_027f582e324e2c 34-35,37,40-49,51-53,52-53,56-59,61,63,67-74,92-93
   h_027f582e324e2c 51
 cmd/kueueviz/frontend/eslint.config.js
   h_027f582e324e2c 3,9,17-20
@@ -20,7 +20,7 @@ site/content/en/community/contribution_guidelines/development.md
 cmd/kueueviz/frontend/src/utils/workloadStatus.test.ts
   h_027f582e324e2c 17,19,21-29,32,35-44,47-50,56-58,65-67
 cmd/kueueviz/frontend/src/types/kubernetes.ts
-  h_027f582e324e2c 17-53
+  h_027f582e324e2c 1-53,17-53
   h_027f582e324e2c 1-16
 cmd/kueueviz/frontend/src/utils/taints.ts
   h_027f582e324e2c 23,32
@@ -29,7 +29,7 @@ cmd/kueueviz/frontend/src/types/index.ts
   h_027f582e324e2c 17-18
   h_027f582e324e2c 1-16
 cmd/kueueviz/frontend/src/types/kueue.ts
-  h_027f582e324e2c 17-42
+  h_027f582e324e2c 1-16,17-42
   h_027f582e324e2c 1-16
 CONTRIBUTING.md
   h_027f582e324e2c 44,50
@@ -42,14 +42,14 @@ cmd/kueueviz/frontend/src/context/AuthContext.test.tsx
 cmd/kueueviz/frontend/src/utils/taints.test.ts
   h_027f582e324e2c 19,22,25,30,35,44,47-52,58,61-65,70-71
 cmd/kueueviz/frontend/src/utils/workloadStatus.ts
-  h_027f582e324e2c 17-19,27-29,31-32,34-35,40-43,46
+  h_027f582e324e2c 17-19,17,19,27-29,31-32,34-35,40-43,40,42,46
 cmd/kueueviz/frontend/src/context/AuthContext.tsx
-  h_027f582e324e2c 17-18,20-25,29,31-40,42,52,71,79,86-88,93,95
+  h_027f582e324e2c 17-18,17-25,20-25,29,31-40,42,52,71,79,86-88,93,95
   h_027f582e324e2c 19
 cmd/kueueviz/frontend/package.json
   h_027f582e324e2c 19,39-41,50-51
 cmd/kueueviz/frontend/src/utils/urlHelper.test.ts
-  h_027f582e324e2c 17,22-26,31,42-43,213,219,225,231,239
+  h_027f582e324e2c 17,22-26,29-33,31,42-43,213,219,225,231,239
   h_027f582e324e2c 29-30,32-33
 hack/make/verify.mk
   h_027f582e324e2c 161,308-311,479-482,590-593
