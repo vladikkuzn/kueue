@@ -1,0 +1,21 @@
+site/content/en/community/contribution_guidelines/website.md
+  s_511769cf026596::t_109851172d2ef1 38,42,44,56
+site/content/zh-CN/docs/tasks/run/python_jobs.md
+  s_511769cf026596::t_b042935e29dcb9 25
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "c47eb7d29b97082981f823377a50f19e1b88b3e5",
+  "prompts": {},
+  "sessions": {
+    "s_511769cf026596": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "aed7763a-f252-4cd3-91d5-0c43761fce06",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "vladikkuzn <vladikkuzn1@gmail.com>"
+    }
+  }
+}
