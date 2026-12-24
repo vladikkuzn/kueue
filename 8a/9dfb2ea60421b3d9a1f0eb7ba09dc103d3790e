@@ -1,0 +1,27 @@
+hack/make/deps.mk
+  s_6685f6ef8e52a7::t_7a20b9076e29c7 168
+hack/tools-installer/README.md
+  s_6685f6ef8e52a7::t_685ba992560e90 7,16-21
+hack/tools-installer/data.json
+  s_6685f6ef8e52a7::t_3be04320052ced 44
+hack/tools-installer/install.py
+  s_6685f6ef8e52a7::t_4c3b46c66343a0 174-177,204,210,212
+hack/tools-installer/install_test.py
+  s_6685f6ef8e52a7::t_365c83d8c98df2 227-229,454-488
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "8a9dfb2ea60421b3d9a1f0eb7ba09dc103d3790e",
+  "prompts": {},
+  "sessions": {
+    "s_6685f6ef8e52a7": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "3a196ed3-5b3c-4489-84bd-085beed03b84",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "vladikkuzn <vladikkuzn1@gmail.com>"
+    }
+  }
+}
