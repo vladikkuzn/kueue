@@ -1,0 +1,23 @@
+hack/tools-installer/README.md
+  s_6685f6ef8e52a7::t_dee9657ba810ee 16-19,29
+hack/tools-installer/install.py
+  s_6685f6ef8e52a7::t_0efd1a0131c5e8 19,27-28,41,95,134,136-150,167,202-238,244,253-261,267,285-298,309-310,318,330-331
+hack/tools-installer/install_test.py
+  s_6685f6ef8e52a7::t_2c461e46e8a6af 18,21,24,26,44-62,415,493-542,576,660-824,914-930,932-934,936-937,939-949,952-956,960
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "37af76f121c305cbecf4f97b2d1c32276ae48213",
+  "prompts": {},
+  "sessions": {
+    "s_6685f6ef8e52a7": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "3a196ed3-5b3c-4489-84bd-085beed03b84",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "vladikkuzn <vladikkuzn1@gmail.com>"
+    }
+  }
+}

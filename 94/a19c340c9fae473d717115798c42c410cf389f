@@ -1,0 +1,21 @@
+hack/tools-installer/install.py
+  s_6685f6ef8e52a7::t_c805aff923c167 252
+hack/tools-installer/install_test.py
+  s_6685f6ef8e52a7::t_bd762e57f64123 524-527,540-541
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "94a19c340c9fae473d717115798c42c410cf389f",
+  "prompts": {},
+  "sessions": {
+    "s_6685f6ef8e52a7": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "3a196ed3-5b3c-4489-84bd-085beed03b84",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "vladikkuzn <vladikkuzn1@gmail.com>"
+    }
+  }
+}
