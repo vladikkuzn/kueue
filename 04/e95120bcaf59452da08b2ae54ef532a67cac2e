@@ -1,0 +1,21 @@
+cmd/experimental/skills/README.md
+  s_6fc395d13708c7::t_fd7a06dd8c9ff6 26,75
+cmd/experimental/skills/kueue-pr-evidence-contract-delta/SKILL.md
+  s_6fc395d13708c7::t_fd7a06dd8c9ff6 1-155
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "04e95120bcaf59452da08b2ae54ef532a67cac2e",
+  "prompts": {},
+  "sessions": {
+    "s_6fc395d13708c7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c845-cd29-73a2-ab23-c43c65846ae2",
+        "model": "gpt-6.1-terra"
+      },
+      "human_author": "vladikkuzn <vladikkuzn1@gmail.com>"
+    }
+  }
+}
